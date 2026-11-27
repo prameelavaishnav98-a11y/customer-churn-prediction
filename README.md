@@ -88,6 +88,16 @@ The project includes a three-page interactive Power BI dashboard.
 ## Project Outcome
 
 This project demonstrates how Machine Learning can help businesses identify customers at risk of churn and develop targeted retention strategies using data-driven insights.
+## Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](visualizations/executive_overview.png)
+
+### 2. Customer Risk Analysis
+![Customer Risk Analysis](visualizations/customer_risk_analysis.png)
+
+### 3. Customer Retention Strategy
+![Customer Retention Strategy](visualizations/customer_retention_strategy.png)
 ## Project Structure
 
 ```text
